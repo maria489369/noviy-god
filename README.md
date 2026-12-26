@@ -1,5 +1,5 @@
 # Отчёт до Нового года
-<img src="https://github.com/maria489369/noviy-god/image.png" alt="Ёлка">
+<img src="https://github.com/maria489369/noviy-god/image.jpg" alt="Ёлка">
 
 ### Описание
 Это отчёт до нового года
